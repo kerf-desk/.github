@@ -1,17 +1,17 @@
-## KERF — Microstructure Execution Desk for Hyperliquid
+# KERF: Local-First Execution Desk for Hyperliquid
 
-Open-source, local-first execution terminal built in Rust for Hyperliquid Perps, HIP-3, and Spot.
+Source-available (BSL 1.1) execution terminal built in Rust for Hyperliquid Perps, HIP-3, and Spot.
 
-- **Single native binary (~8 MB)** — no Electron, no cloud backend, no external CDNs or telemetry.
-- **Zero-trust by construction** — operates strictly via a Hyperliquid trade-only API agent (withdrawals and transfers are impossible at protocol level).
-- **2-host network lock** — compiled and runtime-verified to communicate exclusively with `api.hyperliquid.xyz` and `api.hyperliquid-testnet.xyz`.
-- **Execution suite** — Edge Radar, Smart Maker & Passive TWAP, Spot–Perp Cash & Carry, native candles with drag-and-drop SL/TP, local Execution Journal & CSV export.
-- **Verifiable releases** — public GitHub Actions builds with `SHA256SUMS.txt` and build provenance attestations (`gh attestation verify`).
+* **Native Rust binary (~10.3 MiB):** Runs locally on Windows, Linux, and macOS (Apple Silicon), or headless on your own VPS. No Electron, no cloud backend, no telemetry.
+* **Direct connection & trade-only key:** Connects directly to Hyperliquid (plus optional opt-in public CEX feeds for Anti-Snipe). Uses a Hyperliquid trade-only API agent; withdrawals and transfers are impossible at the protocol level.
+* **Execution & risk tooling:** Smart Maker, Chase Exit, Chase + IOC, Ladder, TWAP, Breakout, Iceberg, Anti-Snipe Shield, 1-click breakeven, and verified `FLATTEN ALL` (zero builder fee on stop-losses and emergency flatten).
+* **Audit & automation:** Post-Trade TCA reconciled against exchange fills, L2 Replay, local loopback HTTP/WS API, and a read-only local MCP bridge for Claude Desktop and Cursor.
+* **Verifiable builds:** Compiled on public GitHub Actions runners with `SHA256SUMS.txt` and signed build-provenance attestations (`gh attestation verify`).
 
-### Links
+## Links
 
-- **Main repository:** [kerf-desk/kerf](https://github.com/kerf-desk/kerf)
-- **Website & fee calculator:** [kerfdesk.app](https://kerfdesk.app)
-- **License:** GNU GPL-3.0-only
+* **Repository:** [kerfdesk/kerf](https://github.com/kerfdesk/kerf)
+* **Website & Docs:** [kerfdesk.app](https://kerfdesk.app) · [kerfdesk.app/docs](https://kerfdesk.app/docs)
+* **License:** Business Source License 1.1 (free for live trading on your own accounts under the Additional Use Grant; see `LICENSE`)
 
-> Independent open-source software. Not affiliated with Hyperliquid.
+> Independent software. Not affiliated with Hyperliquid.
